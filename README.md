@@ -1,2 +1,9 @@
-# smart-chat-bot-hub-37
-A simple chat bot project
+# Chat Bot
+
+A simple chat bot project.
+\n
+## Getting Started
+
+```bash
+python app.py
+```
